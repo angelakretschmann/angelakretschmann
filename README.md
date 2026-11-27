@@ -30,6 +30,10 @@ Pesquisa em equipe que compara quatro arquiteturas para identificar sinais do pa
 
 Projeto de software para identificação de arquivos ilegíveis ou danificados, duplicidades, incompatibilidades de formato e problemas técnicos em acervos de imagens.
 
+### [Realidade virtual e aumentada](https://github.com/angelakretschmann/vaso-realidade-aumentada)
+
+Protótipo de realidade aumentada desenvolvido no Unity para testar o posicionamento e a escala de um objeto virtual em superfícies reais no iPhone. Inclui o script de exportação em C#, o modelo USDZ e instruções de teste.
+
 ## Princípios do trabalho técnico
 
 - integridade e rastreabilidade;
