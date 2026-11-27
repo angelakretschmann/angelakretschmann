@@ -14,6 +14,14 @@ Neste perfil, apresento projetos acadêmicos e técnicos relacionados a:
 
 ## Projetos em destaque
 
+### [TCC de Engenharia de Software](https://github.com/angelakretschmann/TCC-eng-software)
+
+Trabalho em equipe que compara quatro redes neurais convolucionais para classificar imagens microscópicas de células sanguíneas quanto à presença do parasita da malária. O repositório reúne os scripts de treinamento e avaliação e os gráficos de comparação.
+
+### [Vaso em realidade aumentada](https://github.com/angelakretschmann/vaso-realidade-aumentada)
+
+Protótipo em Unity para experimentar a posição e o tamanho de um vaso virtual em superfícies reais. Inclui o script de exportação em C#, o modelo USDZ com texturas e instruções para testá-lo no iPhone com AR Quick Look.
+
 ### [Inventos originários da escola para um mundo melhor](https://github.com/angelakretschmann/inventos-escola)
 
 Ambiente digital voltado à criatividade, ao pensamento científico e ao desenvolvimento de soluções para problemas reais da escola e da comunidade.
