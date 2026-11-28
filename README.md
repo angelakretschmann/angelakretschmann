@@ -16,7 +16,7 @@ Neste perfil, apresento projetos acadêmicos e técnicos relacionados a:
 
 ### [Auditoria de conjuntos de imagens](auditoria-de-conjuntos-de-imagens.md)
 
-Projeto de software para identificação de arquivos ilegíveis ou danificados, duplicidades, incompatibilidades de formato e problemas técnicos em acervos de imagens.
+Proposta individual de uma ferramenta para verificar a qualidade técnica de acervos de imagens, identificando arquivos ilegíveis ou danificados, duplicidades e incompatibilidades de formato.
 
 ### [Inventar para aprender](https://github.com/angelakretschmann/inventos-escola)
 
@@ -28,7 +28,7 @@ Ecossistema editorial dedicado à linguagem, democracia, propriedade intelectual
 
 ### [Análise comparativa de redes neurais convolucionais](https://github.com/angelakretschmann/TCC-eng-software)
 
-Pesquisa em equipe que compara quatro arquiteturas para identificar sinais do parasita da malária em imagens microscópicas de células sanguíneas. O repositório reúne os scripts de treinamento e avaliação e os gráficos comparativos.
+TCC de Engenharia de Software realizado em equipe. Compara quatro arquiteturas de redes neurais convolucionais para classificar imagens microscópicas de células sanguíneas quanto à presença do parasita da malária. O repositório reúne os scripts de treinamento e avaliação e os gráficos comparativos.
 
 ### [Realidade virtual e aumentada](https://github.com/angelakretschmann/vaso-realidade-aumentada)
 
