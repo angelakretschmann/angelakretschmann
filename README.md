@@ -16,7 +16,7 @@ Neste perfil, apresento projetos acadêmicos e técnicos relacionados a:
 
 ### [Auditoria de conjuntos de imagens](auditoria-de-conjuntos-de-imagens.md)
 
-Proposta individual de uma ferramenta para verificar a qualidade técnica de acervos de imagens, identificando arquivos ilegíveis ou danificados, duplicidades e incompatibilidades de formato.
+Projeto individual com um protótipo em Python que verifica a qualidade técnica de acervos de imagens e gera um relatório CSV com arquivos ilegíveis, extensões divergentes e cópias idênticas.
 
 ### [Inventar para aprender](https://github.com/angelakretschmann/inventos-escola)
 
