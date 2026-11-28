@@ -14,7 +14,7 @@ Neste perfil, apresento projetos acadêmicos e técnicos relacionados a:
 
 ## Projetos em destaque
 
-### Auditoria de conjuntos de imagens
+### [Auditoria de conjuntos de imagens](auditoria-de-conjuntos-de-imagens.md)
 
 Projeto de software para identificação de arquivos ilegíveis ou danificados, duplicidades, incompatibilidades de formato e problemas técnicos em acervos de imagens.
 
