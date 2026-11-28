@@ -18,6 +18,10 @@ Neste perfil, apresento projetos acadêmicos e técnicos relacionados a:
 
 Projeto individual com um protótipo em Python que verifica a qualidade técnica de acervos de imagens e gera um relatório CSV com arquivos ilegíveis, extensões divergentes e cópias idênticas.
 
+### [Inventário e verificador de integridade de arquivos periciais](integridade-arquivos-periciais/README.md)
+
+Ferramenta em Python que registra a origem informada e o SHA-256 dos arquivos recebidos e confere depois quais permanecem idênticos, foram alterados, foram acrescentados ou estão ausentes.
+
 ### [Inventar para aprender](https://github.com/angelakretschmann/inventos-escola)
 
 Projeto educacional que convida estudantes a observar problemas da escola e da comunidade e a criar suas próprias soluções.
