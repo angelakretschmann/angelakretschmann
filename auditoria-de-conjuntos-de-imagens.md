@@ -1,7 +1,24 @@
 # Auditoria de conjuntos de imagens
 
-Proposta individual de uma ferramenta para verificar a integridade e a qualidade técnica de acervos de imagens.
+Este projeto surgiu como proposta individual de TCC de Engenharia de Software. O protótipo em Python verifica a qualidade técnica dos arquivos de um acervo antes de eles serem usados em uma análise, uma tarefa que também pode apoiar a organização de evidências na perícia digital.
 
-A proposta é identificar arquivos ilegíveis ou danificados, imagens duplicadas e incompatibilidades de formato. Essas verificações ajudam a organizar o acervo e a registrar problemas técnicos antes de usar as imagens em uma análise.
+## O que o protótipo verifica
 
-O projeto se relaciona com minha atuação em perícia digital, em especial com a organização de acervos e a documentação das verificações realizadas.
+- Arquivos que não abrem ou cuja imagem está ilegível.
+- Divergências entre a extensão do arquivo e o formato detectado.
+- Cópias idênticas, agrupadas pelo hash SHA-256.
+
+O programa percorre a pasta e suas subpastas, lê as imagens sem modificá-las e gera um CSV com o caminho relativo, o status da verificação, o formato, as dimensões, o hash e a referência à primeira cópia encontrada. Reconhece arquivos com extensão JPEG, PNG, GIF, BMP, TIFF e WebP. Nos formatos com múltiplos quadros, o carregamento dos pixels é feito no primeiro quadro. A verificação de duplicidade compara os bytes do arquivo.
+
+## Como executar
+
+Com Python 3.11 ou posterior, rode estes comandos a partir da raiz do repositório. Use um nome de saída que ainda não exista.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r auditoria-imagens/requirements.txt
+python auditoria-imagens/auditar_imagens.py "/caminho/para/imagens" --saida relatorio.csv
+```
+
+[Código do protótipo](auditoria-imagens/auditar_imagens.py)
