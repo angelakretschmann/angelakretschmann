@@ -47,7 +47,7 @@ Protótipo de realidade aumentada desenvolvido no Unity para testar o posicionam
 - Doutora e Mestre em Direito;
 - graduada em Física;
 - estudante de Engenharia de Software;
-- pós-graduanda em Perícia Forense na Universidade de Passo Fundo (UPF)
+- especialista em Perícia Forense pela Universidade de Passo Fundo (UPF)
 - advogada e Agente da Propriedade Industrial;
 - perita judicial e assistente técnica;
 - pesquisadora em propriedade intelectual, inteligência artificial e sociedade da informação.
