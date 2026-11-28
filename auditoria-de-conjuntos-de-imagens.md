@@ -1,6 +1,6 @@
 # Auditoria de conjuntos de imagens
 
-Projeto de software para verificar a integridade e a qualidade técnica de acervos de imagens.
+Proposta individual de uma ferramenta para verificar a integridade e a qualidade técnica de acervos de imagens.
 
 A proposta é identificar arquivos ilegíveis ou danificados, imagens duplicadas e incompatibilidades de formato. Essas verificações ajudam a organizar o acervo e a registrar problemas técnicos antes de usar as imagens em uma análise.
 
