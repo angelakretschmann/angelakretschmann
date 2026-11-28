@@ -14,9 +14,9 @@ Neste perfil, apresento projetos acadêmicos e técnicos relacionados a:
 
 ## Projetos em destaque
 
-### [Inventos originários da escola para um mundo melhor](https://github.com/angelakretschmann/inventos-escola)
+### [Inventar para aprender](https://github.com/angelakretschmann/inventos-escola)
 
-Ambiente digital voltado à criatividade, ao pensamento científico e ao desenvolvimento de soluções para problemas reais da escola e da comunidade.
+Projeto educacional que convida estudantes a observar problemas da escola e da comunidade e a criar suas próprias soluções.
 
 ### [SUBVERSAR](https://github.com/angelakretschmann/subversar-site)
 
