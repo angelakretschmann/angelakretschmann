@@ -22,6 +22,10 @@ Projeto individual com um protótipo em Python que verifica a qualidade técnica
 
 Ferramenta em Python que registra a origem informada e o SHA-256 dos arquivos recebidos e confere depois quais permanecem idênticos, foram alterados, foram acrescentados ou estão ausentes.
 
+### [Triagem estática de DOCX para perícia digital](https://github.com/angelakretschmann/triagem-docx-pericial)
+
+Script Bash para macOS que automatiza a triagem inicial de documentos Word em exames periciais e OSINT: confere o SHA-256 antes e depois do exame, extrai metadados e relações externas, compara URLs visíveis com os destinos reais e sinaliza texto oculto (`w:vanish`). Validado contra um caso de controle; a automação não substitui o exame do perito.
+
 ### [Inventar para aprender](https://github.com/angelakretschmann/inventos-escola)
 
 Projeto educacional que convida estudantes a observar problemas da escola e da comunidade e a criar suas próprias soluções.
@@ -49,6 +53,8 @@ Protótipo de realidade aumentada desenvolvido no Unity para testar o posicionam
 ## Formação e atuação
 
 - Doutora e Mestre em Direito;
+- pós-doutora pela Universidade de Münster (ITM, Alemanha) e pela PUCRS;
+- pós-doutorado em andamento e docência colaboradora no PPGD/UFPR, junto ao GEDAI;
 - graduada em Física;
 - estudante de Engenharia de Software;
 - especialista em Perícia Forense pela Universidade de Passo Fundo (UPF)
@@ -60,4 +66,5 @@ Protótipo de realidade aumentada desenvolvido no Unity para testar o posicionam
 
 - [Kretschmann Advocacia](https://www.kre.adv.br)
 - [SUBVERSAR](https://subversar.com)
+- [Currículo Lattes](http://lattes.cnpq.br/8893041230025089)
 - juridico@kre.adv.br
