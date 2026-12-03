@@ -67,4 +67,7 @@ Protótipo de realidade aumentada desenvolvido no Unity para testar o posicionam
 - [Kretschmann Advocacia](https://www.kre.adv.br)
 - [SUBVERSAR](https://subversar.com)
 - [Currículo Lattes](http://lattes.cnpq.br/8893041230025089)
+- [ORCID 0000-0002-1507-1018](https://orcid.org/0000-0002-1507-1018)
+- [Google Acadêmico](https://scholar.google.com/citations?user=ooOXiJMAAAAJ)
+- [ResearchGate](https://www.researchgate.net/profile/Angela_Kretschmann)
 - juridico@kre.adv.br
