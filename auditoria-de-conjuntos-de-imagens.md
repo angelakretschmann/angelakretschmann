@@ -1,6 +1,6 @@
 # Auditoria de conjuntos de imagens
 
-Este projeto técnico tem como objetivo automatizar a auditoria de conjuntos de imagens. O protótipo em Python verifica a qualidade técnica dos arquivos de um acervo antes de sua utilização em análises, contribuindo também para a organização de evidências na perícia digital.
+Este projeto surgiu a partir da percepção de dificuldades práticas enfrentadas por clientes do escritório na organização e verificação de conjuntos de imagens. O protótipo em Python verifica a qualidade técnica dos arquivos de um acervo antes de sua utilização em análises, contribuindo também para a organização de evidências na perícia digital.
 
 ## O que o protótipo verifica
 
