@@ -34,7 +34,7 @@ Projeto educacional que convida estudantes a observar problemas da escola e da c
 
 Ecossistema editorial dedicado à linguagem, democracia, propriedade intelectual e produção simbólica contemporânea.
 
-### [Análise comparativa de redes neurais convolucionais](https://github.com/angelakretschmann/TCC-eng-software)
+### [Detecção de malária em células sanguíneas usando CNNs](https://github.com/angelakretschmann/TCC-eng-software)
 
 TCC de Engenharia de Software realizado em equipe. Compara quatro arquiteturas de redes neurais convolucionais para classificar imagens microscópicas de células sanguíneas quanto à presença do parasita da malária. O repositório reúne os scripts de treinamento e avaliação e os gráficos comparativos.
 
