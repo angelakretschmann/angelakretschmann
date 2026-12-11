@@ -38,6 +38,8 @@ Ecossistema editorial dedicado à linguagem, democracia, propriedade intelectual
 
 TCC de Engenharia de Software realizado em equipe. Compara quatro arquiteturas de redes neurais convolucionais para classificar imagens microscópicas de células sanguíneas quanto à presença do parasita da malária. O repositório reúne os scripts de treinamento e avaliação e os gráficos comparativos.
 
+**Resultados experimentais:** em um conjunto de validação de 8.268 imagens, a CNN desenvolvida pela equipe alcançou **95,82% de acurácia**, 95,84% de precisão, 95,82% de recall e 95,81% de F1-score, superando EfficientNet (93,55% de acurácia), VGG16 (93,01%) e ResNet50 (63,93%) nas condições do experimento.
+
 ### [Realidade virtual e aumentada](https://github.com/angelakretschmann/vaso-realidade-aumentada)
 
 Protótipo de realidade aumentada desenvolvido no Unity para testar o posicionamento e a escala de um objeto virtual em superfícies reais no iPhone. Inclui o script de exportação em C#, o modelo USDZ e instruções de teste.
